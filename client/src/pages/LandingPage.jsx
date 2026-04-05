@@ -1,13 +1,17 @@
 import React from 'react'
 import { useNavigate } from 'react-router-dom'
 import assets from '../assets/assets'
+import { ThreeAnimation } from '../components/ThreeAnimation'
 
 const LandingPage = () => {
   const navigate = useNavigate()
 
   return (
     <div className="relative min-h-screen w-full overflow-hidden text-white flex flex-col">
-      {/* Background Layer */}
+      {/* Animation Background Layer */}
+      <ThreeAnimation />
+      
+      {/* Static Background Layer */}
       <div className="absolute inset-0 bg-[url('/src/assets/bgImage.svg')] bg-repeat-y bg-cover bg-center blur-sm brightness-75"></div>
 
       {/* Main Content */}
